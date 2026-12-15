@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusTrack | Student Portal</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar"><a class="brand" href="#">✦ CampusTrack</a><p class="nav-label">WORKSPACE</p><a class="nav-item active" href="#dashboard">▦ Dashboard</a><a class="nav-item" href="#attendance">✓ Attendance</a><a class="nav-item" href="#performance">▤ Performance</a><div class="sidebar-bottom"><span class="avatar">GS</span><div><strong>Student Demo</strong><small>Classroom portal</small></div></div></aside>
+  <main class="main" id="dashboard">
+    <header class="page-header"><div><p class="eyebrow">STUDENT OVERVIEW</p><h1>Good day! 👋</h1><p class="muted">Track classroom attendance and academic progress.</p></div><div class="date-pill" id="today-date"></div></header>
+    <section class="summary">
+      <article class="metric"><span>Attendance rate</span><strong id="attendance-rate">100%</strong><div class="progress"><span id="attendance-bar"></span></div><small id="attendance-detail">0 of 0 days present</small></article>
+      <article class="metric"><span>Average marks</span><strong id="average-mark">—</strong><small>Across entered subjects</small></article>
+      <article class="metric"><span>Subjects tracked</span><strong id="subject-count">0</strong><small>Keep your progress updated</small></article>
+    </section>
+    <section class="panel" id="attendance"><div class="panel-head"><div><p class="eyebrow">DAILY CHECK-IN</p><h2>Attendance tracker</h2></div><label class="date-label">Choose date<input type="date" id="attendance-date"></label></div>
+      <p class="muted">Select Present or Absent for your sample student. You can change the status for a selected date.</p>
+      <div class="attendance-card"><div><span class="avatar large">GS</span><div><strong>Gopi Sankar</strong><small>Computer Science • Demo profile</small></div></div><div class="status-buttons"><button id="present-button" class="status present">✓ Present</button><button id="absent-button" class="status">✕ Absent</button></div></div>
+      <p id="attendance-feedback" class="feedback" role="status"></p>
+    </section>
+    <section class="panel" id="performance"><div class="panel-head"><div><p class="eyebrow">ACADEMIC RECORD</p><h2>Subject performance</h2></div><button class="button" id="add-subject">+ Add subject</button></div>
+      <form id="subject-form" hidden><label>Subject name<input id="subject-name" required maxlength="40" placeholder="e.g. Database Management"></label><label>Mark out of 100<input id="subject-mark" required type="number" min="0" max="100" placeholder="e.g. 85"></label><button class="button" type="submit">Save subject</button><button class="button secondary" type="button" id="cancel-subject">Cancel</button></form>
+      <div id="subject-list" class="subject-list"></div><p class="note">Demo only: your records are saved in this browser, not in a school database.</p>
+    </section>
+    <footer>CampusTrack • Student portfolio project</footer>
+  </main>
+</body></html>
